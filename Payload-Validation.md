@@ -15,7 +15,7 @@ Supported validation for payloads
 
 @length min max
 
-@email
+@email [dns]
 
 @date
 
